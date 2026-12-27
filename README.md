@@ -1,5 +1,7 @@
 # blood-repaint
 
+![blood-repaint, a repaint profiler for Blood web apps](cover.png)
+
 For Blood web apps. Blood rebuilds the whole view on every
 step, so there is no per-component rebuild to count. What can be counted is the frame: was it built,
 did it change, was it drawn, and what woke it.
@@ -40,5 +42,10 @@ export default [
   unchanged frame, counts as identical.
 - It says which frames are wasted, not which view function drew what.
 - The bundled test uses a stand-in host, not a Blood build.
+
+## Where it comes from
+
+Built while rewriting [Feega](https://www.feega.app), design in your codebase, in Blood. There it
+found that almost every frame redrawn on hover was identical to the one before.
 
 MIT
