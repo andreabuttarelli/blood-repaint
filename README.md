@@ -8,7 +8,7 @@ tells you how many frames were drawn, how many were identical to the one before,
 them. Plain text for people, `--json` for agents and CI.
 
 ```sh
-npx playwright install chromium webkit
+npx -p github:andreabuttarelli/same-frame playwright install chromium webkit
 npx github:andreabuttarelli/same-frame http://localhost:3000 --browser webkit
 ```
 

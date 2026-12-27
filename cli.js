@@ -15,7 +15,10 @@ if (!url) {
 }
 
 const steps = values.script ? (await import(pathToFileURL(resolve(values.script)).href)).default : undefined
-const report = await measure(url, { browser: values.browser, steps })
+const report = await measure(url, { browser: values.browser, steps }).catch((error) => {
+  console.error(error.message.split('\n')[0])
+  process.exit(2)
+})
 
 if (values.json) {
   console.log(JSON.stringify(report, null, 2))
