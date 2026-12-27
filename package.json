@@ -1,9 +1,9 @@
 {
-  "name": "same-frame",
+  "name": "blood-repaint",
   "version": "0.1.0",
-  "description": "Find canvas, WebGL and WebGPU apps that redraw frames which change nothing, and what triggers them.",
+  "description": "For Blood web apps: find frames rebuilt and redrawn without changing, and what triggers them.",
   "type": "module",
-  "bin": { "same-frame": "cli.js" },
+  "bin": { "blood-repaint": "cli.js" },
   "exports": "./index.js",
   "files": ["cli.js", "index.js", "probe.js"],
   "scripts": { "test": "node --test" },
